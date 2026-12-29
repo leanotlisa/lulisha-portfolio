@@ -35,3 +35,6 @@ node_modules/
 *.log
 *.tmp
 *.zip
+
+# Videos are hosted on Vimeo (InDesign recreates this folder on export)
+publication-web-resources/video/

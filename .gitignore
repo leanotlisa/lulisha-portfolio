@@ -1,0 +1,37 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# InDesign source and lock files (only the web export belongs here)
+*.indd
+*.idml
+*.idlk
+
+# Local hosting / deploy tooling
+.vercel/
+.netlify/
+node_modules/
+
+# Secrets
+.env
+.env.*
+
+# Logs, temp files, archives
+*.log
+*.tmp
+*.zip
